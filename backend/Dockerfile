@@ -18,7 +18,7 @@ WORKDIR /app
 
 # Install Python 3 + venv (for the country-site scrapers)
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends python3 python3-pip python3-venv \
+    && apt-get install -y --no-install-recommends python3 python3-pip python3-venv libatomic1 \
     && rm -rf /var/lib/apt/lists/*
 
 # Node deps + compiled app + Prisma client
